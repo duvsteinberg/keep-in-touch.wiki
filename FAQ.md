@@ -29,4 +29,4 @@ On the old phone: Settings → Save a backup. On the new one: install, then Sett
 It's free during testing, with no account and no ads.
 
 **Can I change the spin?**
-Spin plays your everyday spin (the reel unless you pick another in Settings → Your spin); Spin again is quick; press and hold either one (from v0.1.4) for a fun spin in one of the other styles. All of them pick the same way.
+Spin plays your everyday spin (the prize wheel unless you pick another in Settings → Your spin), and Spin again plays it quickly; press and hold either one for a fun spin in one of the other styles. All of them pick the same way.

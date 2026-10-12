@@ -1,6 +1,6 @@
 ## The daily flow
 
-1. **Spin.** The big round button. Names stream through the card and today's person lands on it, with why they came up ("Starred · Birthday saved").
+1. **Spin.** The big round button. The prize wheel spins, the clicker stops on today's person, and they land on the card with why they came up ("Starred · Birthday saved").
 2. **Call** (the green button) opens your phone's dialer with their number. Or **Copy number**.
 3. **When you're done:** **We talked**, **No answer** or **Didn't call**.
 4. **"Would you have called them today without this?"** Please answer honestly. A "No" is a call the app made happen, and that's what it's for.
@@ -11,13 +11,13 @@ That's it. One person a day is the whole idea.
 
 | Button | What you see | When to use it |
 |---|---|---|
-| **Spin** (the big button) | Your everyday spin, every time (the reel unless you choose another) | Your daily spin |
-| **Spin again** (on the card) | A quick 0.4-second reel | Now isn't right for this person; show me someone else |
-| **Press and hold** Spin or Spin again (from v0.1.4) | A fun spin: one of the other styles, inside the card | When you feel like it |
+| **Spin** (the big button) | Your everyday spin, every time (the prize wheel unless you choose another) | Your daily spin |
+| **Spin again** (on the card) | Your everyday spin, sped up to under a second | Now isn't right for this person; show me someone else |
+| **Press and hold** Spin or Spin again | A fun spin: one of the other styles, inside the card | When you feel like it |
 
 - The first spin of each day is always your full everyday spin, whichever button you press.
 - After a spin, the screen scrolls so the card sits at the top. The big Spin is still there above it.
-- **Choose your everyday spin** in **Settings → Your spin**: Reel, Orbit, Deal, Board, Spotlight, Classic dial, Telephone, Tuner or Prize wheel. The rest become your fun spins.
+- **Choose your everyday spin** in **Settings → Your spin**: Prize wheel (the default), Reel, Orbit, Deal, Board, Spotlight, Classic dial, Telephone or Tuner. The rest become your fun spins.
 - A fun spin picks exactly the same way as any spin; only the animation differs. Nothing on the screen changes: just hold a spin button for half a second.
 - **Spin again tells the app "not now",** not "never". Someone you skip sits out until tomorrow; skip them again and they sit out longer (about 2½ days, then a week).
 

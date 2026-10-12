@@ -2,6 +2,7 @@ The full list is in [CHANGELOG.md](https://github.com/duvsteinberg/keep-in-touch
 
 | Version | Highlights |
 |---|---|
+| **v0.1.5** | The prize wheel is the everyday spin, in the app's colors; Spin again plays your own spin, quickly; Your test runs four weeks |
 | **v0.1.4** | Nine spin styles, including the new prize wheel and three rotary dials; choose your everyday spin; fun spin (press and hold); the card scrolls to the top after a spin; English only |
 | **v0.1.3** | The reel replaces the rotary dial; better at telling services from people; reminder-added in stats |
 | **v0.1.2** | Reminder tied to a moment; Add to Apple Calendar; quick Spin again; browser-enforced privacy |
