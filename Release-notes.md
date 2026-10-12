@@ -2,6 +2,7 @@ The full list is in [CHANGELOG.md](https://github.com/duvsteinberg/keep-in-touch
 
 | Version | Highlights |
 |---|---|
+| **v0.1.8** | A welcome screen on the first open; a link preview when the address is shared; screenshots in Android's install sheet; license: all rights reserved, app free to use |
 | **v0.1.7** | A new Settings page (an overview with current values, a page per row); Appearance: follow the phone, or always light or dark; a help report by WhatsApp or email; the back gesture goes back a step |
 | **v0.1.6** | Turns with the phone; no empty space under the card after a spin; holding Spin selects no text; all nine spins in the prize wheel's greens and smoother, especially on iPhones; send your stats by WhatsApp or email |
 | **v0.1.5** | The prize wheel is the everyday spin, in the app's colors; Spin again plays your own spin, quickly; Your test runs four weeks |

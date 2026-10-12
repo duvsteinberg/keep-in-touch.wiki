@@ -31,5 +31,8 @@ It follows your phone's light or dark setting. To keep it one way: Settings → 
 **Is it free? Is there an account?**
 It's free during testing, with no account and no ads.
 
+**Is it open source?**
+The code is public so anyone can check how the app treats their data, but all rights are reserved: it may not be copied or reused without asking. See [LICENSE](https://github.com/duvsteinberg/keep-in-touch/blob/main/LICENSE).
+
 **Can I change the spin?**
 Spin plays your everyday spin (the prize wheel unless you pick another in Settings → Appearance), and Spin again plays it quickly; press and hold either one for a fun spin in one of the other styles. All of them pick the same way.
