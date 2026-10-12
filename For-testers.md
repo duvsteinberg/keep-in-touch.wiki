@@ -6,7 +6,7 @@ Thank you for testing. The test runs four weeks, and the one thing it tries to l
 2. **Use it whenever you feel like it.** If you stop, that's useful to know too. No guilt, no streaks.
 3. **Answer the two questions after each call honestly,** especially "Would you have called them today without this?"
 4. **Tag wrong picks** (Business, Don't suggest). That's how it learns, and it tells us which rules need work.
-5. **At the end:** Settings → Open the checkpoint → **Share my stats** → **Copy summary**, and send it. Answer the first question again, and join a short 15-minute call.
+5. **At the end:** Settings → Open the checkpoint → **Share my stats** → **Send by WhatsApp** (or **Send by email**), and send it. Answer the first question again, and join a short 15-minute call.
 
 ## What we will and won't do
 

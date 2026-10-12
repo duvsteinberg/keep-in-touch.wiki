@@ -16,7 +16,8 @@ That's it. One person a day is the whole idea.
 | **Press and hold** Spin or Spin again | A fun spin: one of the other styles, inside the card | When you feel like it |
 
 - The first spin of each day is always your full everyday spin, whichever button you press.
-- After a spin, the screen scrolls so the card sits at the top. The big Spin is still there above it.
+- After a spin, the screen scrolls just far enough to show the whole card (on a tall phone, often not at all). The big Spin is still there above it.
+- The app turns with your phone, upright or sideways.
 - **Choose your everyday spin** in **Settings → Your spin**: Prize wheel (the default), Reel, Orbit, Deal, Board, Spotlight, Classic dial, Telephone or Tuner. The rest become your fun spins.
 - A fun spin picks exactly the same way as any spin; only the animation differs. Nothing on the screen changes: just hold a spin button for half a second.
 - **Spin again tells the app "not now",** not "never". Someone you skip sits out until tomorrow; skip them again and they sit out longer (about 2½ days, then a week).
@@ -44,6 +45,6 @@ Changed your mind? **Settings → Hidden from spins → Put back.** Tags show an
 ## Other screens
 
 - **History:** every spin, call and tag, by day.
-- **Settings → Open the checkpoint:** your numbers so far, the main one being *calls you wouldn't have made otherwise*, week by week. **Share my stats** gives a counts-only summary to copy or save (no names, numbers or label names).
+- **Settings → Open the checkpoint:** your numbers so far, the main one being *calls you wouldn't have made otherwise*, week by week. **Share my stats** gives a counts-only summary (no names, numbers or label names) to send by WhatsApp or email, copy, or save. WhatsApp and email open with it filled in; you choose who gets it.
 - **How often to try someone new:** Less, Normal (one spin in five) or More.
 - **Start over:** reset what it learned, or erase everything on this device.

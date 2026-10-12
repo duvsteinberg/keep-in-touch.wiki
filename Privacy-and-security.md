@@ -7,7 +7,7 @@
 - **Your browser enforces it.** The page tells the browser to load and contact only the app's own address and to run only the app's own code. Anything else is refused before it's requested.
 - **What can leave, only when you choose:**
   - a **backup** file you save (it holds everything, so keep it private);
-  - **Share my stats**: counts only, never names, numbers or label names;
+  - **Share my stats**: counts only, never names, numbers or label names. Send by WhatsApp or Send by email opens that app with the summary filled in, and nothing goes until you choose who gets it and press send there (if WhatsApp isn't installed, its website opens and sees the summary);
   - the **reminder** text and time, when you add it to your calendar;
   - a **phone number**, when you tap Call (it goes to your dialer).
 
