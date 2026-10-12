@@ -23,10 +23,13 @@ Yes, once installed. It opens and spins offline.
 On iPhone the home-screen icon and Safari keep separate data. Always open it from the icon.
 
 **I got a new phone.**
-On the old phone: Settings → Save a backup. On the new one: install, then Settings → Restore a backup.
+On the old phone: Settings → Backup → Save a backup. On the new one: install, then Settings → Backup → Restore a backup.
+
+**Can I have it dark, or light?**
+It follows your phone's light or dark setting. To keep it one way: Settings → Appearance → Light or Dark.
 
 **Is it free? Is there an account?**
 It's free during testing, with no account and no ads.
 
 **Can I change the spin?**
-Spin plays your everyday spin (the prize wheel unless you pick another in Settings → Your spin), and Spin again plays it quickly; press and hold either one for a fun spin in one of the other styles. All of them pick the same way.
+Spin plays your everyday spin (the prize wheel unless you pick another in Settings → Appearance), and Spin again plays it quickly; press and hold either one for a fun spin in one of the other styles. All of them pick the same way.

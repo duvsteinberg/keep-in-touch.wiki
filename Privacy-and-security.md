@@ -8,6 +8,7 @@
 - **What can leave, only when you choose:**
   - a **backup** file you save (it holds everything, so keep it private);
   - **Share my stats**: counts only, never names, numbers or label names. Send by WhatsApp or Send by email opens that app with the summary filled in, and nothing goes until you choose who gets it and press send there (if WhatsApp isn't installed, its website opens and sees the summary);
+  - a **help report** (Settings → Help and feedback): the app version, your phone's system and browser, counts, your choices in Settings and the last few errors, with anything in quotes and long numbers removed, plus anything you type. Never names, numbers or labels. It opens WhatsApp or email filled in, and you choose who gets it;
   - the **reminder** text and time, when you add it to your calendar;
   - a **phone number**, when you tap Call (it goes to your dialer).
 

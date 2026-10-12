@@ -20,8 +20,8 @@ Setup takes about three minutes. Do everything on your phone.
 ## After setup
 
 - **The file is read on your phone.** Nothing is uploaded. You can delete the exported file afterwards.
-- **Save a backup now and then:** **Settings → Save a backup**. It's one file with your contacts and what the app learned; keep it private. The app reminds you after a week.
+- **Save a backup now and then:** **Settings → Backup → Save a backup**. It's one file with your contacts and what the app learned; keep it private. The app reminds you after a week.
 - **New contacts later?** Export again and choose **Update from a new contacts file**. Everything learned about people already there is kept.
-- **New phone?** Install the app on the new phone and use **Settings → Restore a backup**.
+- **New phone?** Install the app on the new phone and use **Settings → Backup → Restore a backup**.
 
 Next: [[Using Keep in Touch]].

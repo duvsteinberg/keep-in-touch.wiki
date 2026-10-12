@@ -18,7 +18,7 @@ That's it. One person a day is the whole idea.
 - The first spin of each day is always your full everyday spin, whichever button you press.
 - After a spin, the screen scrolls just far enough to show the whole card (on a tall phone, often not at all). The big Spin is still there above it.
 - The app turns with your phone, upright or sideways.
-- **Choose your everyday spin** in **Settings → Your spin**: Prize wheel (the default), Reel, Orbit, Deal, Board, Spotlight, Classic dial, Telephone or Tuner. The rest become your fun spins.
+- **Choose your everyday spin** in **Settings → Appearance**: Prize wheel (the default), Reel, Orbit, Deal, Board, Spotlight, Classic dial, Telephone or Tuner. The rest become your fun spins.
 - A fun spin picks exactly the same way as any spin; only the animation differs. Nothing on the screen changes: just hold a spin button for half a second.
 - **Spin again tells the app "not now",** not "never". Someone you skip sits out until tomorrow; skip them again and they sit out longer (about 2½ days, then a week).
 
@@ -45,6 +45,9 @@ Changed your mind? **Settings → Hidden from spins → Put back.** Tags show an
 ## Other screens
 
 - **History:** every spin, call and tag, by day.
-- **Settings → Open the checkpoint:** your numbers so far, the main one being *calls you wouldn't have made otherwise*, week by week. **Share my stats** gives a counts-only summary (no names, numbers or label names) to send by WhatsApp or email, copy, or save. WhatsApp and email open with it filled in; you choose who gets it.
-- **How often to try someone new:** Less, Normal (one spin in five) or More.
-- **Start over:** reset what it learned, or erase everything on this device.
+- **Settings → Your test:** your numbers so far, the main one being *calls you wouldn't have made otherwise*, week by week. **Share my stats** gives a counts-only summary (no names, numbers or label names) to send by WhatsApp or email, copy, or save. WhatsApp and email open with it filled in; you choose who gets it.
+- **Settings → Appearance:** colors follow your phone's light or dark setting, or stay Light or Dark if you choose; your everyday spin is chosen here too.
+- **Settings → Someone new:** how often a spin tries someone the app knows little about: Less, Normal (one spin in five) or More.
+- **Settings → Help and feedback:** write what happened (optional) and send a help report by WhatsApp or email to whoever you choose. It has the app version, your phone's system and browser, counts and the last few errors; never names, numbers or labels.
+- **Settings → Start over:** reset what it learned, or erase everything on this device.
+- Settings is one short list: each row shows its current value and opens its own page. The phone's back gesture goes back a step.
